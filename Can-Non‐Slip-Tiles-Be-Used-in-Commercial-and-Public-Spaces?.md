@@ -2,6 +2,8 @@
 
 [Non slip Outdoor tiles](https://goo.gl/maps/LuUvTReCfRNeHjAXA) are a type of flooring that is designed to prevent slips and falls. They are often used in commercial and public spaces, such as hospitals, schools, and retail stores, where there is a high risk of slips and falls.
 
+![Non-Slip Tiles For Commercial Space](https://i2.paste.pics/3bdfab733b96f223edb32232ba7b0799.png)
+
 ## Are There Regulations Governing Their Use?
 
 Yes, there are regulations governing the use of non-slip tiles in commercial and public spaces. These regulations vary from country to country, but they typically require that non-slip tiles be used in areas where there is a high risk of slips and falls.
@@ -33,3 +35,12 @@ When choosing non-slip tiles for your commercial or public space, it is importan
 ### Conclusion
 
 Non-slip tiles are a valuable safety feature for commercial and public spaces. They can help to reduce the risk of slips and falls, which can create a safer environment for everyone. When choosing non-slip tiles for your space, it is important to consider the type of traffic, the amount of water or other liquids, and the desired appearance. By choosing the right non-slip tiles, you can create a safer and more inviting space for everyone.
+
+**Initial Tiles & Bathware**
+
+26 Sterling Rd, Minchinbury NSW 2760, Australia
+
+https://initialtilesandbathware.com.au/
+61 (02) 9623 0000
+
+![Initial tiles & Bathware Google Business Profile](https://i2.paste.pics/c01a181e5edc282be794fe5869c42c33.png)
